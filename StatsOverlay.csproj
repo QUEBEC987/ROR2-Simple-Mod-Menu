@@ -1,0 +1,89 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net472</TargetFramework>
+    <AssemblyName>StatsOverlay</AssemblyName>
+    <RootNamespace>StatsOverlay</RootNamespace>
+    <LangVersion>latest</LangVersion>
+  </PropertyGroup>
+
+  <PropertyGroup>
+    <GameManagedPath>D:\SteamLibrary\steamapps\common\Risk of Rain 2\Risk of Rain 2_Data\Managed</GameManagedPath>
+    <R2ModmanProfilePath>$(AppData)\r2modmanPlus-local\RiskOfRain2\profiles\Dev</R2ModmanProfilePath>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Reference Include="BepInEx">
+        <HintPath>$(R2ModmanProfilePath)\BepInEx\core\BepInEx.dll</HintPath>
+        <Private>false</Private>
+    </Reference>
+    <Reference Include="0Harmony">
+        <HintPath>$(R2ModmanProfilePath)\BepInEx\core\0Harmony.dll</HintPath>
+        <Private>false</Private>
+    </Reference>
+    <Reference Include="RoR2">
+        <HintPath>$(GameManagedPath)\RoR2.dll</HintPath>
+        <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine">
+        <HintPath>$(GameManagedPath)\UnityEngine.dll</HintPath>
+        <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.CoreModule">
+        <HintPath>$(GameManagedPath)\UnityEngine.CoreModule.dll</HintPath>
+        <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.PhysicsModule">
+        <HintPath>$(GameManagedPath)\UnityEngine.PhysicsModule.dll</HintPath>
+        <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.IMGUIModule">
+        <HintPath>$(GameManagedPath)\UnityEngine.IMGUIModule.dll</HintPath>
+        <Private>false</Private>
+    </Reference>
+    <Reference Include="com.unity.multiplayer-hlapi.Runtime">
+        <HintPath>$(GameManagedPath)\com.unity.multiplayer-hlapi.Runtime.dll</HintPath>
+        <Private>false</Private>
+    </Reference>
+    <Reference Include="HGCSharpUtils">
+        <HintPath>$(GameManagedPath)\HGCSharpUtils.dll</HintPath>
+        <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.InputLegacyModule">
+        <HintPath>$(GameManagedPath)\UnityEngine.InputLegacyModule.dll</HintPath>
+        <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.TextRenderingModule">
+        <HintPath>$(GameManagedPath)\UnityEngine.TextRenderingModule.dll</HintPath>
+        <Private>false</Private>
+    </Reference>
+    <Reference Include="KinematicCharacterController">
+        <HintPath>$(GameManagedPath)\KinematicCharacterController.dll</HintPath>
+        <Private>false</Private>
+    </Reference>
+    <Reference Include="MMHOOK_RoR2">
+        <HintPath>$(R2ModmanProfilePath)\BepInEx\plugins\MMHOOK\MMHOOK_RoR2.dll</HintPath>
+        <Private>false</Private>
+    </Reference>
+    <Reference Include="MonoMod.RuntimeDetour">
+        <HintPath>$(R2ModmanProfilePath)\BepInEx\core\MonoMod.RuntimeDetour.dll</HintPath>
+        <Private>false</Private>
+    </Reference>
+    <Reference Include="MonoMod.Utils">
+        <HintPath>$(R2ModmanProfilePath)\BepInEx\core\MonoMod.Utils.dll</HintPath>
+        <Private>false</Private>
+    </Reference>
+    <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies.Net472" Version="1.0.3">
+        <PrivateAssets>all</PrivateAssets>
+    </PackageReference>
+  </ItemGroup>
+
+  <Target Name="DeployToR2Modman" AfterTargets="Build">
+    <PropertyGroup>
+      <DeployDir>$(R2ModmanProfilePath)\BepInEx\plugins\StatsOverlay</DeployDir>
+    </PropertyGroup>
+    <MakeDir Directories="$(DeployDir)" />
+    <Copy SourceFiles="$(TargetPath)" DestinationFolder="$(DeployDir)" />
+  </Target>
+
+</Project>

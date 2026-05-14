@@ -1,0 +1,8 @@
+is_global = true
+build_property.RootNamespace = StatsOverlay
+build_property.ProjectDir = C:\Dev\Ror2Mods\mods\StatsOverlay\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.CsWinRTUseWindowsUIXamlProjections = false
+build_property.EffectiveAnalysisLevelStyle = 
+build_property.EnableCodeStyleSeverity = 

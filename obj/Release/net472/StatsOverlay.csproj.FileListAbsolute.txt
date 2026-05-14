@@ -1,0 +1,9 @@
+C:\Dev\Ror2Mods\mods\StatsOverlay\bin\Release\net472\StatsOverlay.dll
+C:\Dev\Ror2Mods\mods\StatsOverlay\bin\Release\net472\StatsOverlay.pdb
+C:\Dev\Ror2Mods\mods\StatsOverlay\obj\Release\net472\StatsOverlay.csproj.AssemblyReference.cache
+C:\Dev\Ror2Mods\mods\StatsOverlay\obj\Release\net472\StatsOverlay.GeneratedMSBuildEditorConfig.editorconfig
+C:\Dev\Ror2Mods\mods\StatsOverlay\obj\Release\net472\StatsOverlay.AssemblyInfoInputs.cache
+C:\Dev\Ror2Mods\mods\StatsOverlay\obj\Release\net472\StatsOverlay.AssemblyInfo.cs
+C:\Dev\Ror2Mods\mods\StatsOverlay\obj\Release\net472\StatsOverlay.csproj.CoreCompileInputs.cache
+C:\Dev\Ror2Mods\mods\StatsOverlay\obj\Release\net472\StatsOverlay.dll
+C:\Dev\Ror2Mods\mods\StatsOverlay\obj\Release\net472\StatsOverlay.pdb
